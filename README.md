@@ -6,9 +6,8 @@
 
 ## Live URL
 
-- **Production Web Dashboard:** [https://netsight-mu.vercel.app](https://netsight-mu.vercel.app)
-- **Custom Domain:** [https://netsight.online](https://netsight.online)
-- **Backend API Service:** [https://net-sight-tbd4.vercel.app/api/v1](https://net-sight-tbd4.vercel.app/api/v1)
+- **Production Web Dashboard:** [https://netsight-mu.vercel.app](https://netsight.54.221.181.187.sslip.io/app)
+
 
 ---
 
