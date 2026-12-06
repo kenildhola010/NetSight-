@@ -6,7 +6,7 @@
 
 ## Live URL
 
-- **Production Web Dashboard:** [https://netsight-mu.vercel.app](https://netsight.54.221.181.187.sslip.io/app)
+- **Production Web Dashboard:** [https://netsight.54.221.181.187.sslip.io/app](https://netsight.54.221.181.187.sslip.io/app)
 
 
 ---
